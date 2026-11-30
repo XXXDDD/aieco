@@ -3048,6 +3048,17 @@
         "research"
       ],
       "url": "https://openai.com/index/science-at-the-frontier"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "anthropic-36fb5b1c7a9f",
+      "provider": "anthropic",
+      "published_at": null,
+      "source": "discovered:anthropic-economics",
+      "title": "Working with AI",
+      "topics": [],
+      "url": "https://www.anthropic.com/research/working-with-ai"
     }
   ],
   "schema_version": 1
