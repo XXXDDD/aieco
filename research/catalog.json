@@ -3059,6 +3059,19 @@
       "title": "Working with AI",
       "topics": [],
       "url": "https://www.anthropic.com/research/working-with-ai"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "openai-b29cd02dde08",
+      "provider": "openai",
+      "published_at": "2026-12-02",
+      "source": "discovered:openai-official-research-feed",
+      "title": "The demand for frontier intelligence",
+      "topics": [
+        "research"
+      ],
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     }
   ],
   "schema_version": 1
