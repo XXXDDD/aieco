@@ -3072,6 +3072,41 @@
         "research"
       ],
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "anthropic-239eb0f2751a",
+      "provider": "anthropic",
+      "published_at": null,
+      "source": "discovered:anthropic-economics",
+      "title": "Understanding the acceleration in AI capabilities",
+      "topics": [],
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "anthropic-a394222af432",
+      "provider": "anthropic",
+      "published_at": null,
+      "source": "discovered:anthropic-economics",
+      "title": "Can coding agents accelerate social science?",
+      "topics": [],
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "openai-4009cd96dd72",
+      "provider": "openai",
+      "published_at": "2026-12-10",
+      "source": "discovered:openai-official-research-feed",
+      "title": "Reconstructing molecular structures with AI",
+      "topics": [
+        "research"
+      ],
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     }
   ],
   "schema_version": 1
