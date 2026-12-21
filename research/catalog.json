@@ -3107,6 +3107,54 @@
         "research"
       ],
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "anthropic-d45b7e372b6c",
+      "provider": "anthropic",
+      "published_at": null,
+      "source": "discovered:anthropic-economics",
+      "title": "Anthropic Economic Index data release:",
+      "topics": [],
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "anthropic-aa3f083048a4",
+      "provider": "anthropic",
+      "published_at": null,
+      "source": "discovered:anthropic-economics",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "topics": [],
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "openai-e86aae62215a",
+      "provider": "openai",
+      "published_at": "2026-12-15",
+      "source": "discovered:openai-official-research-feed",
+      "title": "Dynamic Weird Machine Programming",
+      "topics": [
+        "research"
+      ],
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "openai-88f5bfc0a828",
+      "provider": "openai",
+      "published_at": "2026-12-18",
+      "source": "discovered:openai-official-research-feed",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "topics": [
+        "research"
+      ],
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     }
   ],
   "schema_version": 1

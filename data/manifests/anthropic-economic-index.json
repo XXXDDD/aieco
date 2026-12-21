@@ -1,11 +1,15 @@
 {
-  "file_count": 86,
+  "file_count": 95,
   "files": [
     ".gitattributes",
     ".gitignore",
     "README.md",
-    "labor_market_impacts/job_exposure.csv",
-    "labor_market_impacts/task_penetration.csv",
+    "labor_market_impacts/2026_03/job_exposure.csv",
+    "labor_market_impacts/2026_03/task_penetration.csv",
+    "labor_market_impacts/2026_12/job_exposure.csv",
+    "labor_market_impacts/2026_12/task_matches.csv",
+    "labor_market_impacts/2026_12/task_penetration.csv",
+    "labor_market_impacts/README.md",
     "release_2025_02_10/README.md",
     "release_2025_02_10/SOC_Structure.csv",
     "release_2025_02_10/automation_vs_augmentation.csv",
@@ -86,7 +90,12 @@
     "release_2026_06_26/data_documentation.md",
     "robot_exposure/README.md",
     "robot_exposure/robot_exposure_occupations.csv",
-    "robot_exposure/robot_exposure_tasks.csv"
+    "robot_exposure/robot_exposure_tasks.csv",
+    "v1.0/1p_api.csv",
+    "v1.0/README.md",
+    "v1.0/claude_ai.csv",
+    "v1.0/claude_code.csv",
+    "v1.0/manifest.json"
   ],
   "files_truncated": false,
   "homepage": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
@@ -94,6 +103,6 @@
   "license": "MIT",
   "monitoring": "Hugging Face repository SHA and file listing; content not mirrored",
   "provider": "anthropic",
-  "revision": "4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6",
+  "revision": "f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9",
   "schema_version": 1
 }
