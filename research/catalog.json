@@ -3155,6 +3155,19 @@
         "research"
       ],
       "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "dataset_ids": [],
+      "description": "",
+      "id": "openai-7c825765ca73",
+      "provider": "openai",
+      "published_at": "2026-12-23",
+      "source": "discovered:openai-official-research-feed",
+      "title": "Animating worlds",
+      "topics": [
+        "research"
+      ],
+      "url": "https://openai.com/index/animating-worlds"
     }
   ],
   "schema_version": 1
